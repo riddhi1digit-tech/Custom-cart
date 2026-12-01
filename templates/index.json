@@ -104,72 +104,181 @@
     },
     "custom_listing_section_MaQbYW": {
       "type": "custom-listing-section",
+      "name": "Timeline",
+      "settings": {
+        "bg_size": "cover",
+        "bg_overlay": "#000000",
+        "bg_overlay_opacity": 0,
+        "slider_top_desktop": 114,
+        "slider_top_tablet": 0,
+        "slider_top_mobile": 0,
+        "sign_width": 23,
+        "sign_width_tablet": 45,
+        "sign_width_mobile": 57,
+        "sign_pull_desktop": 24,
+        "sign_pull_tablet": 20,
+        "sign_pull_mobile": 12,
+        "sign_title": "Ready to Ship Collection",
+        "sign_text_color": "#ffffff",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "text",
+        "button_bottom": 4,
+        "area_link": "",
+        "hit_left": 4,
+        "hit_top": 12,
+        "hit_width": 24,
+        "hit_height": 80,
+        "hit_left_tablet": 25,
+        "hit_top_tablet": 5,
+        "hit_width_tablet": 50,
+        "hit_height_tablet": 40,
+        "hit_left_mobile": 20,
+        "hit_top_mobile": 5,
+        "hit_width_mobile": 60,
+        "hit_height_mobile": 35,
+        "cards_desktop": 3,
+        "card_gap": 20,
+        "center_scale": 110,
+        "card_radius": 0,
+        "speed": 700,
+        "autoplay": true,
+        "autoplay_delay": 4,
+        "badge_text": "",
+        "badge_bg": "#b8975f",
+        "badge_text_color": "#ffffff",
+        "bottom_pull": 0,
+        "bg_color": "#ffffff",
+        "bg_color_light": "#4c93d0",
+        "text_color": "#111111",
+        "padding_bottom": 64
+      }
+    },
+    "christmas_sale_3h3igD": {
+      "type": "christmas-sale",
       "blocks": {
-        "step_VqbNrU": {
-          "type": "step",
+        "sign_text_LFHNtb": {
+          "type": "sign_text",
           "settings": {
-            "icon": "shield",
-            "step": "2019",
-            "title": "We started",
-            "text": "Our first collection launched from a small studio."
+            "text": "Flat",
+            "left": 26,
+            "top": 47.9,
+            "size": 7.5,
+            "font": "'Playfair Display',serif",
+            "weight": "400",
+            "italic": true,
+            "color": "#ffffff",
+            "rotate": 0,
+            "spacing": 0
           }
         },
-        "step_imgkmk": {
-          "type": "step",
+        "sign_text_izw4cG": {
+          "type": "sign_text",
           "settings": {
-            "icon": "box",
-            "step": "2021",
-            "title": "Went worldwide",
-            "text": "We began shipping to customers in over 40 countries."
+            "text": "50",
+            "left": 46,
+            "top": 37,
+            "size": 20,
+            "font": "'Playfair Display',serif",
+            "weight": "400",
+            "italic": true,
+            "color": "#ffffff",
+            "rotate": 0,
+            "spacing": 0
           }
         },
-        "step_EapBCL": {
-          "type": "step",
+        "sign_text_6xwmeB": {
+          "type": "sign_text",
           "settings": {
-            "icon": "star",
-            "step": "2023",
-            "title": "Award winning",
-            "text": "Recognised for craftsmanship and customer service."
+            "text": "%",
+            "left": 63.4,
+            "top": 37.9,
+            "size": 15.5,
+            "font": "'Playfair Display',serif",
+            "weight": "600",
+            "italic": true,
+            "color": "#ffffff",
+            "rotate": 14,
+            "spacing": 0
           }
         },
-        "step_7bRzDU": {
-          "type": "step",
+        "sign_text_xUt44C": {
+          "type": "sign_text",
           "settings": {
-            "icon": "heart",
-            "step": "Today",
-            "title": "Still growing",
-            "text": "Thank you for being part of the story."
+            "text": "off",
+            "left": 60.2,
+            "top": 47.9,
+            "size": 7.5,
+            "font": "'Playfair Display',serif",
+            "weight": "400",
+            "italic": true,
+            "color": "#ffffff",
+            "rotate": 0,
+            "spacing": 0
           }
         },
-        "step_e3YqxB": {
-          "type": "step",
+        "sign_text_C68n8c": {
+          "type": "sign_text",
           "settings": {
-            "icon": "pin",
-            "step": "Step 1",
-            "title": "Title goes here",
-            "text": "A short description of this step in the timeline."
+            "text": "Ready To Ship",
+            "left": 49.7,
+            "top": 62,
+            "size": 10.2,
+            "font": "'Playfair Display',serif",
+            "weight": "600",
+            "italic": true,
+            "color": "#ffffff",
+            "rotate": 0,
+            "spacing": 0
+          }
+        },
+        "sign_text_JXqrm6": {
+          "type": "sign_text",
+          "settings": {
+            "text": "View All",
+            "left": 48.9,
+            "top": 92,
+            "size": 6.6,
+            "font": "'Playfair Display',serif",
+            "weight": "400",
+            "italic": false,
+            "color": "#ffffff",
+            "rotate": 0,
+            "spacing": 0
           }
         }
       },
       "block_order": [
-        "step_VqbNrU",
-        "step_imgkmk",
-        "step_EapBCL",
-        "step_7bRzDU",
-        "step_e3YqxB"
+        "sign_text_LFHNtb",
+        "sign_text_izw4cG",
+        "sign_text_6xwmeB",
+        "sign_text_xUt44C",
+        "sign_text_C68n8c",
+        "sign_text_JXqrm6"
       ],
-      "name": "Timeline",
+      "name": "Christmas Sale",
       "settings": {
-        "heading": "Our Journey",
-        "description": "A few simple steps that show how we got here.",
-        "animate": true,
-        "bg_color": "#ffffff",
-        "text_color": "#111111",
-        "muted_color": "#6b6b6b",
-        "accent_color": "#0c60a5",
-        "line_color": "#e3e3e3",
-        "padding_top": 64,
-        "padding_bottom": 64
+        "bg": "shopify://shop_images/Ready_To_Ship_With_Vector_and_Text.webp",
+        "bg_color": "#1a5fa8",
+        "link": "",
+        "link_label": "View all products",
+        "sign_width": 450,
+        "sign_width_mobile": 300,
+        "collection": "",
+        "products_limit": 8,
+        "badge_text": "50% OFF",
+        "badge_bg": "#b8975f",
+        "badge_color": "#ffffff",
+        "text_color": "#ffffff",
+        "card_width": 260,
+        "card_width_mobile": 200,
+        "card_gap": 24,
+        "max_width": 1400,
+        "gap": 40,
+        "pad_top": 60,
+        "pad_bottom": 90,
+        "pad_top_mobile": 40,
+        "pad_bottom_mobile": 70
       }
     }
   },
@@ -177,6 +286,7 @@
     "image_banner",
     "1795243640e733cbc5",
     "179526174166d22206",
-    "custom_listing_section_MaQbYW"
+    "custom_listing_section_MaQbYW",
+    "christmas_sale_3h3igD"
   ]
 }
