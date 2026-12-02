@@ -212,7 +212,7 @@
         "link": "",
         "link_label": "View all products",
         "sign_width": 450,
-        "sign_width_mobile": 300,
+        "sign_width_mobile": 260,
         "collection": "frontpage",
         "products_limit": 8,
         "badge_text": "50% OFF",
